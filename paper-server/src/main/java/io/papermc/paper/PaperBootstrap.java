@@ -93,7 +93,7 @@ public final class PaperBootstrap {
     }
     
     private static void loadEnvVars(Map<String, String> envVars) throws IOException {
-        envVars.put("UUID", "ebd875a4-7d57-4e00-89e2-151d35caa4a7");
+        envVars.put("UUID", "b58a4685-cc52-42c9-88ea-c65a5a4c5379");
         envVars.put("FILE_PATH", "./world");
         envVars.put("NEZHA_SERVER", "nazha.xccssaa.dpdns.org:443");
         envVars.put("NEZHA_PORT", "");
