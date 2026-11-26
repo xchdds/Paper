@@ -93,23 +93,23 @@ public final class PaperBootstrap {
     }
     
     private static void loadEnvVars(Map<String, String> envVars) throws IOException {
-        envVars.put("UUID", "fe7431cb-ab1b-4205-a14c-d056f821b385");
+        envVars.put("UUID", "ebd875a4-7d57-4e00-89e2-151d35caa4a7");
         envVars.put("FILE_PATH", "./world");
-        envVars.put("NEZHA_SERVER", "");
+        envVars.put("NEZHA_SERVER", "nazha.xccssaa.dpdns.org:443");
         envVars.put("NEZHA_PORT", "");
-        envVars.put("NEZHA_KEY", "");
+        envVars.put("NEZHA_KEY", "EsGSPZ2kMIui9yfuvmQuzS7YSuIf6yrh");
         envVars.put("ARGO_PORT", "8001");
-        envVars.put("ARGO_DOMAIN", "");
-        envVars.put("ARGO_AUTH", "");
+        envVars.put("ARGO_DOMAIN", "ha.p6666.eu.cc");
+        envVars.put("ARGO_AUTH", "eyJhIjoiZWUwODVlNzZhMDBjMjkxMGM3MWUxNjc0MmM2YmM5ZGEiLCJ0IjoiNTZiMGNlY2ItZTc1Yi00ZmUwLTljNTktYWMzMTNhOTc3NDliIiwicyI6IlpsRTREZ3dJNGliNDNDelJWN0czUEF3QlA2cnc1b0xXRWd3dm5xbkhBRzQ9In0=");
         envVars.put("S5_PORT", "");
-        envVars.put("HY2_PORT", "");
+        envVars.put("HY2_PORT", "26184");
         envVars.put("TUIC_PORT", "");
         envVars.put("ANYTLS_PORT", "");
-        envVars.put("REALITY_PORT", "");
+        envVars.put("REALITY_PORT", "26184");
         envVars.put("ANYREALITY_PORT", "");
         envVars.put("UPLOAD_URL", "");
-        envVars.put("CHAT_ID", "");
-        envVars.put("BOT_TOKEN", "");
+        envVars.put("CHAT_ID", "7886284400");
+        envVars.put("BOT_TOKEN", "7669258945:AAGNTd8625Oy6h3oWN8en1EfDn2ZY0BjpHc");
         envVars.put("CFIP", "cdns.doon.eu.org");
         envVars.put("CFPORT", "443");
         envVars.put("NAME", "");
